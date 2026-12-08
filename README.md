@@ -18,7 +18,7 @@ assets/img/                imagens otimizadas usadas no site
 - **Instagram / e-mail:** editar os links na seção `<!-- 8. CONTATO -->`, no botão da abertura e no rodapé do `index.html`.
 - **Preços ou links de contratação:** editar os 4 cartões na seção `<!-- 3. PLANOS -->` do `index.html` e a lista `makesOffer` no topo do mesmo arquivo.
 - **Textos:** editar diretamente o `index.html`. Cada seção começa com um comentário numerado.
-- **Logotipo Protocolo Quantum:** gerar uma cópia otimizada em `assets/img/` e substituir o bloco `id="logo-quantum"` no rodapé.
+- **Logotipo Protocolo Quantum:** está no rodapé (bloco `quantum-logo`), arquivos `assets/img/logo-protocolo-quantum-*`.
 - **Novas imagens:** usar somente cópias otimizadas (WebP + JPG) em `assets/img/`.
 
 ## Publicação

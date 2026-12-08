@@ -175,7 +175,8 @@ a.canal:hover{border-color:var(--lima);transform:translateY(-4px)}
 .rodape ul{list-style:none;display:grid;gap:10px;font-size:.95rem}
 .rodape a{text-decoration:none;color:#bdbdbd}
 .rodape a:hover{color:var(--lima)}
-.quantum-espaco{border:1.5px dashed #444;border-radius:14px;min-height:120px;display:grid;place-items:center;text-align:center;padding:16px;color:#777;font-size:.8rem}
+.quantum-logo{justify-self:end;align-self:center}
+.quantum-logo img{width:min(100%,280px);height:auto}
 .copy{margin-top:46px;padding-top:22px;border-top:1px solid var(--linha);font-size:.8rem;color:#6d6d6d;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 
@@ -219,6 +220,7 @@ a.canal:hover{border-color:var(--lima);transform:translateY(-4px)}
   .contato .grade{grid-template-columns:1fr}
   .rodape .grade{grid-template-columns:1fr;text-align:center}
   .rodape .marca img,.rodape .marca p{margin-inline:auto}
+  .quantum-logo{justify-self:center}
 }
 @media (min-width:981px){.pontos{display:none}}
 @media (max-width:640px){
